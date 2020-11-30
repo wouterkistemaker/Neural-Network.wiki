@@ -1,3 +1,0 @@
-* Home
-  * Tutorial
-  * Example
