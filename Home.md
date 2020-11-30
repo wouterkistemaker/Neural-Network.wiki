@@ -37,6 +37,11 @@ Congratulations, you now created your first `NeuralNetwork`-object. You can mess
 
 
 ### How to train the network
+
+To train the network, one can either use the `train()` or `train(long duration)` function. This first function executes 1 training-cycle so to have an accurate training-process, one will have to use a loop to execute this task a lot of times (Everything above 10.000 times will probably produce very accurate results). The second functions takes an amount of milliseconds to work with, so 5000 means the network will train itself for 5 seconds. 
+
+Keep in mind that one second already executes the train-cycle between 25.000 and 35.000 times.
+
 // TODO
 ### How to save/load the network
 // TODO
