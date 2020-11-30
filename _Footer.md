@@ -1,1 +1,4 @@
-Go back to the [homepage](https://github.com/wouterkistemaker/Neural-Network/wiki/Home)
+### Navigation
+* [repository overview](https://github.com/wouterkistemaker/Neural-Network/)
+* [wiki-homepage](https://github.com/wouterkistemaker/Neural-Network/wiki/Home) 
+* [source-code](https://github.com/wouterkistemaker/Neural-Network/src)
